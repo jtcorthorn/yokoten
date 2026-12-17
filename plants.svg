@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300" fill="none" stroke="#191c20" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><title>A wilted plant with the right label</title><defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(49)"><path d="M0 0V6" stroke="#2c6ba0" stroke-width="1.3"/></pattern><pattern id="d" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#2c6ba0" stroke="none"/></pattern></defs><ellipse cx="160" cy="262" rx="125" ry="14" fill="url(#h)" stroke="none"/><g stroke="#2c6ba0"><circle cx="235" cy="62" r="26" fill="url(#d)"/><path d="M235 21V10m0 95v10m-42-53h-12m94 0h13m-84-31-10-10m72 10 10-10m-11 72 10 10m-71-10-10 10"/></g>
+<g stroke-width="5"><path d="M154 166Q141 80 86 80m69 87Q139 43 106 39m50 131q12-71 72-49m-68 38q18-101 7-120"/></g>
+<path d="M95 81Q46 53 27 135q42 1 68-54ZM114 42Q61 8 46 68q30-19 68-26ZM165 58q-1-40-47-44 5 23 47 44ZM165 39q39-24 37 27-16-6-37-27ZM205 118q50-19 76 24-47 2-76-24Z" fill="#2c6ba0"/>
+<path d="M90 81q-36 11-52 44m73-82L67 52m97 1-38-33m39 19q15-4 27 14m19 68q30 4 52 15" stroke="#fff" stroke-width="2"/>
+<path d="M141 121Q111 89 74 134q33 9 67-13Zm27 8q11-65 60-42-34 2-60 42Z" fill="#fff"/>
+<path fill="white" d="m80 160 23 91q54 22 108 0l23-91Z"/><path fill="url(#h)" d="m84 172 19 79q54 22 108 0l4-18q-61 8-86-20l-6-39Z" stroke="none"/>
+<rect x="70" y="145" width="172" height="34" fill="#2c6ba0" rx="5"/><path d="M81 154h149" stroke="white" stroke-width="2"/>
+<g transform="translate(227 158) rotate(-17)"><path d="M0 0h62v89H0Z" fill="white"/><path d="M34 34q-29-7-18-21 16 4 18 21m0 0q-1-23 15-22 1 20-15 22v13m-19 9h34M15 68h34" stroke-width="2.1"/></g></svg>

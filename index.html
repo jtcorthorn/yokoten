@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Try Yokoten, a six-step method for testing a second use for a good idea. Explore three fictional transfers, then take a prompt or the free kit.">
+<title>Yokoten · Turn one success into many opportunities</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.choices,#reset,.bench fieldset,.prompt{display:none}.bench,.write{display:block}.intro .line-link{display:none}</style></noscript>
+<script defer src="logic.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#experiment" tabindex="0">Skip to the experiment</a>
+<header class="shell mast">
+  <a class="identity" href="#top"><img src="mark.svg" width="36" height="36" alt="">Yokoten</a>
+  <nav aria-label="Main"><a href="#method" class="learn">The method</a><a href="https://github.com/jtcorthorn/yokoten">GitHub <span aria-hidden="true">↗</span></a><a class="ink" href="https://github.com/jtcorthorn/yokoten/archive/refs/tags/v1.0.0.zip">Download kit <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main id="top">
+  <div class="shell intro">
+    <h1>Turn one success into many opportunities.</h1>
+    <div><p>Can a print shop teach a bakery something? Move one small change between workplaces. See when it helps and when to leave it behind.</p><a class="line-link" href="#your-turn">Use your own example <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <section class="shell" id="experiment" aria-labelledby="experiment-title">
+    <div class="switcher">
+      <h2 id="experiment-title">Where should the idea go?</h2>
+      <div class="choices" role="group" aria-label="Choose a destination">
+        <button type="button" data-example="bakery" aria-pressed="true">Bakery</button>
+        <button type="button" data-example="costumes" aria-pressed="false">Costume hire</button>
+        <button type="button" data-example="plants" aria-pressed="false">Plant shop</button>
+      </div>
+    </div>
+    <noscript><p class="notice">This is the bakery example. Turn on JavaScript to change the conditions. The method, <a href="WORKSHEET.md">worksheet</a> and download also work without it.</p></noscript>
+    <div class="spread">
+      <article class="scene origin">
+        <div><p class="folio">01 / What worked</p><h3>Print shop</h3>
+        <p id="source-text">Staff matched each print to its order slip before sealing the sleeve. Wrong orders fell from 12 to 3 per 200 comparable orders.</p></div>
+        <img src="print.svg" alt="A wave print and an order slip carry the same 17 tag." width="320" height="300">
+      </article>
+      <div class="arrow" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M7 21h27M22 9l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></div>
+      <article class="scene target">
+        <div><a class="folio jump" href="#verdict"><span id="folio">02 / Worth testing</span> ↓</a><h3 id="dest">Bakery</h3>
+        <p id="trouble">Two customers share a name. The boxes look alike. Staff can still match the pickup number to the box before handing it over.</p></div>
+        <img id="art" src="bakery.svg" alt="A cake box and a customer's matching pickup ticket." width="320" height="300">
+      </article>
+    </div>
+    <div class="caption"><span>Fictional examples · 200 handoffs each</span><button id="reset" type="button">Reset example <span aria-hidden="true">↺</span></button></div>
+    <div class="bench">
+      <fieldset>
+        <legend>Change the conditions</legend>
+        <label class="field" for="evidence">How reliable was the original result?</label>
+        <select id="evidence">
+          <option value="matched">Same order mix and reporting</option>
+          <option value="unclear">The reporting form changed</option>
+        </select>
+        <div class="control"><label for="errors" id="error-label">Wrong handoffs per 200</label><output for="errors" id="errors-value">5</output></div>
+        <input id="errors" type="range" min="0" max="20" value="5" step="1">
+        <div class="control"><label for="seconds">Extra time per check</label><output for="seconds" id="seconds-value">12 sec</output></div>
+        <input id="seconds" type="range" min="0" max="60" value="12" step="3">
+        <p id="assumption" class="aside">Each mix-up takes 20 minutes to fix. Adjust either slider to challenge the idea.</p>
+      </fieldset>
+      <div class="verdict" id="verdict" data-kind="test" tabindex="-1">
+        <div role="status" aria-live="polite" aria-atomic="true">
+          <p class="folio" id="decision-tag">Worth testing</p>
+          <h2 id="call">Match the number at pickup.</h2>
+          <p id="why">The check must prevent at least 3 of 5 mix-ups to save time. How many it will prevent is unknown.</p>
+        </div>
+        <div id="budget">
+          <div class="bar-caption"><span>Time spent checking</span><strong id="cost">40 min</strong></div>
+          <div class="track"><i id="cost-bar"></i></div>
+          <div class="bar-caption"><span>Most time recoverable</span><strong id="ceiling">100 min</strong></div>
+          <div class="track"><i id="ceiling-bar"></i></div>
+        </div>
+        <div class="trial"><h3 id="next-title">Smallest useful test</h3><p id="next">Replay the same 200 pickups with and without the number check. Include two people with the same name. Compare with completed orders. Stop if new mix-ups appear or the time saved does not cover checking.</p></div>
+      </div>
+    </div>
+    <details id="math"><summary>How the recommendation works</summary>
+      <div><p>First check the evidence and the cause. A change in reporting can hide errors. A label check cannot keep a plant cool. Only compare time if the same mechanism could address this particular problem.</p>
+      <p id="equation">200 × 12 seconds ÷ 60 = 40 minutes. Five mix-ups × 20 minutes = 100 minutes at most. Two prevented mix-ups would only break even.</p>
+      <p>These examples count staff time only. They assume one check per handoff and no fixed setup cost. Customer harm, safety requirements and binding rules need a separate judgment. The original improvement rate is never used as a prediction.</p></div>
+    </details>
+  </section>
+  <section class="shell method" id="method" aria-labelledby="m-title">
+    <div><h2 id="m-title">What travels <br>with the idea?</h2><p>Yokoten is a practice of sharing learning across teams. Here the useful part is the moment of the check, while a mistake is still easy to fix.</p><a class="line-link" href="https://github.com/jtcorthorn/yokoten/blob/main/WORKSHEET.md">Open the worksheet <span aria-hidden="true">↗</span></a></div>
+    <ol>
+      <li><strong>Reconstruct</strong><span>What changed for people? Check the numbers against a fair comparison.</span></li>
+      <li><strong>Abstract</strong><span>Explain why it worked without naming a tool. Where would that explanation break?</span></li>
+      <li><strong>Expand</strong><span>Look for a step to remove, a useful combination, a new audience or time to give back.</span></li>
+      <li><strong>Connect</strong><span>Find the receiving team’s decision. Keep what it already does well.</span></li>
+      <li><strong>Evaluate</strong><span>Compare a small change with doing nothing. Who bears the cost if it fails?</span></li>
+      <li><strong>Prioritize</strong><span>Choose one test, name a reason to stop and leave the rest for later.</span></li>
+    </ol>
+  </section>
+  <section class="paper" id="your-turn" aria-labelledby="your-title">
+    <div class="shell write">
+      <div><h2 id="your-title">Try your own case.</h2><p>Make a prompt for your assistant. You can use a fictional example or keep the blanks for later.</p>
+      <p class="aside">Your text stays on this page. Nothing is submitted or saved by the demo. Leave out names and sensitive details before copying.</p></div>
+      <div class="prompt">
+        <label for="example">What changed, and how do you know?</label>
+        <textarea rows="2" id="example" maxlength="900" placeholder="For example, returns fell after a fitting check." autocomplete="off"></textarea>
+        <label for="receive">Where else could it help? What must stay?</label>
+        <textarea rows="2" id="receive" maxlength="900" placeholder="A second team already checks orders at dispatch." autocomplete="off"></textarea>
+        <div class="actions"><button type="button" class="ink" id="copy">Copy prompt</button><button type="button" id="use">Use this demo</button><button type="button" id="clear">Clear</button></div>
+        <p id="copy-status" role="status"></p>
+        <details id="preview"><summary>Read or select the prompt</summary><textarea id="prompt-text" aria-label="Complete prompt" readonly rows="9">Apply Yokoten to [observed result] and [receiving situation]. Identify a mechanism, a reason it could fail, and one test against current practice. Recommend only.</textarea></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="shell"><span>Yokoten · v1.0.0</span><a href="https://jtcorthorn.github.io/">More by JT Corthorn ↗</a><a href="https://github.com/jtcorthorn/yokoten/blob/main/LICENSE">MIT license</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

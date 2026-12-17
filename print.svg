@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300" fill="none" stroke="#191c20" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
+<title>A print, sleeve and numbered slip</title>
+<defs>
+<pattern id="stripe" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V7" stroke="#191c20" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.75" cy="1.75" r="1.1" fill="#2c6ba0" stroke="none"/></pattern>
+<pattern id="shadow" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(56)"><path d="M0 0V5" stroke="#2c6ba0" stroke-width="1"/></pattern>
+</defs>
+<ellipse cx="164" cy="262" rx="122" ry="15" fill="url(#shadow)" stroke="none"/>
+<g transform="translate(40 55) rotate(-12 111 99)">
+<path fill="url(#stripe)" d="M9 8H204v202H9z"/><path fill="#fff" d="M2 0h195v202H2z"/>
+<path fill="#2c6ba0" d="M15 12h169v149H15z"/><circle cx="137" cy="47" r="22" fill="white" stroke="none"/>
+<path d="M16 118Q42 77 67 85Q87 88 124 74Q152 64 184 77V159H16Z" fill="#fff" stroke="none"/>
+<path d="M16 99C56 19 102 34 101 76 94 66 85 60 73 65Q55 70 81 95Q113 119 151 106Q166 101 183 91V158H16Z" fill="#fff"/>
+<path fill="#2c6ba0" d="M16 117Q32 69 61 59Q43 99 94 116Q141 131 182 107V159H16Z" stroke="none"/>
+<path d="M21 118Q32 93 44 84Q40 120 101 132Q137 142 178 123M21 131Q29 112 37 112Q58 143 109 145Q138 151 177 137M28 147Q31 139 36 137L50 151" stroke="white" stroke-width="2"/>
+<g fill="white" stroke="none"><circle cx="54" cy="41" r="3"/><circle cx="73" cy="32" r="2"/><circle cx="35" cy="58" r="2"/><circle cx="84" cy="38" r="1.7"/></g>
+<path d="M15 12h169v149H15zM17 176h64M17 186h46" stroke-width="2"/>
+<path d="M155 184q9-20 14 1l10-12-4 14 11-5" stroke-width="1.8"/>
+</g>
+<g transform="rotate(11 206 163)"><path d="M145 58h121v175H145z" fill="#fff"/>
+<path d="M145 62h121v66l-59 49-62-49z" fill="url(#dots)"/><path d="M145 127l61 43 60-43v108H145z" fill="#fff"/><path d="M145 235l49-50m72 50-46-50" stroke-width="1.6"/>
+<rect x="171" y="78" width="68" height="50" rx="3" fill="#2c6ba0"/><g transform="translate(184,90) scale(1.06)" stroke="#fff" stroke-width="4.3"><path d="M0 5 7 0v24M0 24h14M20 0h18l-12 24"/></g>
+</g><g transform="translate(209 182) rotate(15)"><path d="M0 0h73v13a7 7 0 0 0 0 14v33H0V27a7 7 0 0 0 0-14Z" fill="#fff"/><path d="M11 11h51M11 17h51" stroke-width="1.4" stroke-dasharray="3 4"/><g transform="translate(19,25) scale(0.86)" stroke="#191c20" stroke-width="4.3"><path d="M0 5 7 0v24M0 24h14M20 0h18l-12 24"/></g></g>
+<path d="M234 27v24m-12-12h24m35 63v16m-8-8h16" stroke="#2c6ba0"/>
+</svg>
