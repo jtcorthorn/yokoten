@@ -175,6 +175,15 @@ footer span{margin-right:auto}
  .actions{font-size:.84rem;gap:11px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+.compact-verdict{display:none}
+@media screen and (max-width:680px){
+ .compact-verdict:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;
+  align-items:center;min-height:44px;padding:8px 0 12px;color:var(--ink);text-decoration:none}
+ .compact-verdict strong,.compact-tag{display:block}
+ .compact-verdict strong{font-size:.95rem;line-height:1.3}
+ .compact-tag{font-size:.8rem;color:var(--sub);margin-top:2px}
+ .compact-link{padding-inline-end:4px;color:var(--blue);font-size:.875rem;text-decoration:underline;text-underline-offset:3px}
+}
 @media print{
  .shell{width:100%}nav,.choices,.actions,#reset,.arrow,.line-link,footer a,.skip,#copy-status{display:none!important}
  .paper{padding:24px 0}.mast{min-height:48px}.intro,.bench,.method{padding:20px 0}

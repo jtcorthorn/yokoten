@@ -2,7 +2,7 @@
 
 Find a useful second application for something that worked. Identify the part worth carrying over, the step it would change and a reason to stop before you roll it out.
 
-[Try the interactive demo](https://jtcorthorn.github.io/yokoten/) · [Download the v1.0.0 kit](https://github.com/jtcorthorn/yokoten/archive/refs/tags/v1.0.0.zip) · [Take the worksheet](WORKSHEET.md) · [Assistant instructions](skill/yokoten/SKILL.md)
+[Try the interactive demo](https://jtcorthorn.github.io/yokoten/) · [Download the v1.0.1 kit](https://github.com/jtcorthorn/yokoten/archive/refs/tags/v1.0.1.zip) · [Take the worksheet](WORKSHEET.md) · [Assistant instructions](skill/yokoten/SKILL.md)
 
 ## Your first minute
 

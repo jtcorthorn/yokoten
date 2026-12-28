@@ -17,6 +17,8 @@
     el("verdict").dataset.kind=v.kind;
     put("call",v.title); put("why",v.reason); put("decision-tag",v.tag);
     put("folio","02 / "+v.tag);
+    put("compact-title",active==="plants" && v.kind==="other" ? "Do not add another label check." : v.title); put("compact-tag",v.tag);
+    el("compact-verdict").hidden=false;
     put("next",v.trial); put("next-title",v.kind==="keep"?"When to reconsider":"Smallest useful test");
     el("budget").hidden=!v.show;
     put("cost",v.cost+" min"); put("ceiling",v.ceiling+" min");
